@@ -25,3 +25,11 @@ android/
 npm-debug.*
 *.tsbuildinfo
 .DS_Store
+
+# Python scraper
+__pycache__/
+*.pyc
+data/
+*.db
+*.db-wal
+*.db-shm
