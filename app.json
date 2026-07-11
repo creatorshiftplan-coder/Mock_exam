@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "PYQ Mock Test",
+    "slug": "pyq-mock-test",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.pyqmocktest.app"
+    }
+  }
+}
